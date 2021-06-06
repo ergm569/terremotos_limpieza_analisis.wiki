@@ -1,17 +1,15 @@
 ### code
 
-Contiene el código del proyecto en diferentes formatos:
+Contiene los siguientes ficheros:
 
-* 1
-* 2
+* **terremotos_limpieza_analisis.Rmd** : Código en Markdown (R) con la resolución de la práctica.
+* **terremotos_limpieza_analisis.html** : Resolución de la práctica en formato html.
+* **terremotos_limpieza_analisis.pdf** : Resolución de la práctica en formato pdf.
 
-### csv
+### data
 
-Contiene el dataset **terremotos_centro_sur_america.csv** con los registros resultantes del webscrapping. 
-El dataset también se encuentra publicado en Zenodo en la sgt url: https://zenodo.org/record/4670969
+Contiene los siguientes ficheros:
 
-La licencia del dataset es de tipo **CC BY-SA 4.0 License**
-
-### respuestas
-
-Contiene los documentos Respuestas.docx y Respuestas.pdf con las respuestas del enunciado de la prácitca.
+* **terremotos_centro_sur_america.csv** : Dataset con el registro de sismos, sin procesar.
+* **terremotos_centro_sur_america_clean.csv** : Dataset con el registro de sismos, luego de la limpieza.
+* **Paises.csv** : Lista de países del mundo, utilizados en la resolución de la práctica.
