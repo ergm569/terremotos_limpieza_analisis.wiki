@@ -1,0 +1,1 @@
+El contenido de este proyecto y el dataset utilizado están bajo la licencia [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/)
